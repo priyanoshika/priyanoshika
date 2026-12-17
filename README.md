@@ -3,7 +3,7 @@
 **M.Sc. Data Science Graduate (CGPA: 8.88)** building end-to-end **Generative AI / RAG systems**, **machine learning web apps**, and **Power BI analytics**.
 
 - **Focus Areas:** LLM Engineering (LangChain, LangGraph, ChromaDB), Applied ML (scikit-learn, SMOTE, Flask), and Business Intelligence (Power BI, DAX, SQL)
-- **Availability:** Immediate joiner | Open to relocating to any city
+- **Availability:** Immediate joiner | Open to relocation
 - **Reach me:** [priyadharshinid311@gmail.com](mailto:priyadharshinid311@gmail.com) | [LinkedIn](https://www.linkedin.com/in/pd-ds)
 
 ---
